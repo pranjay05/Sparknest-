@@ -43,6 +43,10 @@
 		<name>DuplicateRule</name>
 	</types>
 	<types>
+		<members>SparkNest_Weekly_Enquiry_Summary</members>
+		<name>Flow</name>
+	</types>
+	<types>
 		<members>Enquiry_Product__c-Product Enquiry Layout</members>
 		<members>Enquiry__c-Care Plan Enquiry Layout</members>
 		<members>Enquiry__c-Product Enquiry Layout</members>
