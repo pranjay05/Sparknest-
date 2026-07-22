@@ -43,7 +43,7 @@
 		<name>DuplicateRule</name>
 	</types>
 	<types>
-		<members>SparkNest_Weekly_Enquiry_Summary</members>
+		<members>flow_3</members>
 		<name>Flow</name>
 	</types>
 	<types>
@@ -59,6 +59,14 @@
 	<types>
 		<members>*</members>
 		<name>Profile</name>
+	</types>
+	<types>
+		<members>Sparknest/Cases_by_Priority_YeC1</members>
+		<members>Sparknest/Enquiries_by_Type_Qvw1</members>
+		<members>Sparknest/New_Enquiries_This_Month_rep5_dTA1</members>
+		<members>Sparknest/New_Enquirys_Report_Wjd1</members>
+		<members>Sparknest/Weekly_New_Enquiries_niG1</members>
+		<name>Report</name>
 	</types>
 	<types>
 		<members>*</members>
